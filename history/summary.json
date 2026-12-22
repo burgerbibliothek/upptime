@@ -14,7 +14,7 @@
     "timeDay": 925,
     "timeWeek": 916,
     "timeMonth": 1019,
-    "timeYear": 1003,
+    "timeYear": 1004,
     "dailyMinutesDown": {}
   },
   {
@@ -22,17 +22,17 @@
     "url": "https://katalog.burgerbib.ch/detail.aspx?ID=129129",
     "icon": "https://icons.duckduckgo.com/ip3/katalog.burgerbib.ch.ico",
     "slug": "archivkatalog",
-    "status": "down",
-    "uptime": "99.28%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "98.99%",
-    "time": 1384,
-    "timeDay": 1424,
-    "timeWeek": 1368,
-    "timeMonth": 1552,
-    "timeYear": 1450,
+    "status": "up",
+    "uptime": "99.24%",
+    "uptimeDay": "78.77%",
+    "uptimeWeek": "96.68%",
+    "uptimeMonth": "99.24%",
+    "uptimeYear": "98.93%",
+    "time": 1385,
+    "timeDay": 1574,
+    "timeWeek": 1424,
+    "timeMonth": 1562,
+    "timeYear": 1451,
     "dailyMinutesDown": {
       "2026-01-19": 20,
       "2026-01-30": 37,
@@ -58,7 +58,7 @@
       "2026-08-27": 499,
       "2026-09-16": 424,
       "2026-12-21": 29,
-      "2026-12-22": 0
+      "2026-12-22": 306
     }
   },
   {
@@ -76,7 +76,7 @@
     "timeDay": 551,
     "timeWeek": 738,
     "timeMonth": 712,
-    "timeYear": 852,
+    "timeYear": 853,
     "dailyMinutesDown": {
       "2026-01-05": 14,
       "2026-01-12": 25,
@@ -125,7 +125,7 @@
     "timeDay": 459,
     "timeWeek": 583,
     "timeMonth": 598,
-    "timeYear": 634,
+    "timeYear": 635,
     "dailyMinutesDown": {}
   }
 ]
